@@ -10,13 +10,13 @@ i'm drawn to the process of figuring things out — exploring unfamiliar technol
 
 ## Featured Projects
 
-**[Growing-Chapters](https://github.com/Sharad64i/Growing-Chapters)**
+**Growing-Chapters**
 
-A multi-tenant platform that manages the full student journey — school setup, academics, students, teachers and parents — built with Next.js 16 and Supabase.
+A platform that manages the full student journey — school setup, academics, students, teachers and parents — built with Next.js 16 and Supabase.
 
-**[Pane-and-pdf](https://github.com/Sharad64i/Pane-and-pdf)**
+**Pane-and-pdf**
 
-Tools for working with PDFs and documents.
+Merge, split, annotate and compress right here. Your files are processed and stored in this browser only.
 
 ---
 
